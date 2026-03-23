@@ -1,0 +1,33 @@
+
+{
+  "editor.linkedEditing": false,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.cursorBlinking": "expand",
+  "editor.fontFamily": "Fira Code, Consolas, 'Courier New', monospace",
+  "editor.fontLigatures": true,
+  "editor.hover.enabled": true,
+  "editor.stickyScroll.enabled": false,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.wordWrap": "wordWrapColumn",
+  "editor.quickSuggestions": { "strings": "on" },
+  "editor.fontSize": 13,
+  "editor.minimap.enabled": true,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+  "explorer.compactFolders": false,
+  "files.autoSave": "afterDelay",
+  "workbench.iconTheme": "symbols",
+  "workbench.productIconTheme": "fluent-icons",
+  "workbench.colorTheme": "Oscura Midnight",
+  "workbench.statusBar.visible": true,
+  "workbench.colorCustomizations": {
+    "terminal.background": "#00000000"
+  },
+  "breadcrumbs.enabled": false,
+  "workbench.startupEditor": "none",
+  "workbench.editor.enablePreviewFromQuickOpen": false,
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.useInlineCompletions": true,
+  "tailwindCSS.emmetCompletions": true
+}
